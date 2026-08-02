@@ -2,9 +2,13 @@
 
 ![Banner del Campamento de Invierno ICPC 2026](assets/banner-cicp-2026.png){ .site-banner }
 
-Gracias por llegar hasta este sitio. Este repositorio nace para que el aprendizaje del **Campamento de Invierno ICPC 2026** no se pierda cuando terminan las clases: aquí reunimos apuntes, ejercicios, ideas de solución y código para que cada participante pueda seguir practicando, repasando y compartiendo conocimiento.
+Bienvenida y bienvenido al sitio del **Campamento de Invierno ICPC 2026**. Este espacio fue creado para la comunidad: para quienes participaron en las clases, para quienes quieren repasar a su ritmo y para quienes llegan buscando una forma cercana de seguir aprendiendo programación competitiva.
 
-Este espacio también es una forma de comunidad. Cada explicación, corrección o solución aportada ayuda a que otra persona entienda mejor un problema, desbloquee una idea o se anime a seguir intentando. Si estás leyendo esto, ya eres parte de esta red de aprendizaje.
+Gracias por estar aquí, por estudiar, por compartir dudas, por explicar una idea a otra persona y por aportar a que este material siga creciendo. Cada apunte, ejercicio, corrección y solución ayuda a que alguien más entienda un problema, se anime a intentarlo de nuevo o encuentre el empujón que necesitaba para avanzar.
+
+Queremos que este sitio sea una casa común para el aprendizaje del campamento: un lugar ordenado, abierto y hecho con cariño, donde el conocimiento no se queda solo en una clase, sino que sigue disponible para toda la comunidad.
+
+Si encuentras un error, tienes una mejor explicación o quieres sumar una solución, tu aporte es bienvenido. Puedes revisar la [guía para contribuir](https://github.com/Gustavo-Harnisch/CICP-2026/blob/main/CONTRIBUTING.md) antes de enviar cambios.
 
 ## Qué encontrarás aquí
 

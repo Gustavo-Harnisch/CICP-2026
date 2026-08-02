@@ -2,13 +2,13 @@
 
 ![Banner del Campamento de Invierno ICPC 2026](docs/assets/banner-cicp-2026.png)
 
-Repositorio público de material para el **Campamento de Invierno ICPC 2026**. El sitio reúne apuntes, clases, ejercicios, ideas de solución y código de programación competitiva para los niveles inicial y avanzado.
+Repositorio público de material para la comunidad del **Campamento de Invierno ICPC 2026**. Este sitio reúne apuntes, clases, ejercicios, ideas de solución y código de programación competitiva para que quienes participaron, quienes quieran repasar y quienes lleguen después puedan seguir aprendiendo a su ritmo.
 
 Sitio publicado: <https://gustavo-harnisch.github.io/CICP-2026/>
 
 ## Objetivo
 
-Este repositorio busca dejar disponible el material del campamento en un formato ordenado, fácil de navegar y útil para estudiar después de las clases. La documentación está construida con MkDocs y organizada por nivel, día y ejercicios.
+Este repositorio busca que el aprendizaje del campamento siga disponible para toda la comunidad en un formato ordenado, fácil de navegar y útil para estudiar después de las clases. La documentación está construida con MkDocs y organizada por nivel, día y ejercicios.
 
 ## Estructura
 
