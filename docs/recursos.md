@@ -20,6 +20,7 @@ entre jornadas. Ajusta o quita lo que no aplique a tu campamento.
 - [cp-algorithms.com](https://cp-algorithms.com/) — algoritmos explicados con implementación en C++.
 - [USACO Guide](https://usaco.guide/) — guía progresiva por nivel.
 - [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf) — libro gratuito de Antti Laaksonen.
+- [Handbook USM](https://github.com/ProgramacionCompetitivaUTFSM/Handbook-USM) — material de referencia del equipo de Programación Competitiva UTFSM.
 
 ## Plantilla de código
 
