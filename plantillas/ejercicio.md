@@ -1,30 +1,40 @@
-# Ejercicios — Día N
+# Plantilla de contribución — índice de algoritmos
 
-## A — Nombre del problema
+Usa esta plantilla para completar un problema dentro de `snippets/{nivel}/dia-XX/ejercicios/`.
 
-**Link:** [Enunciado](URL de Codeforces)
+**Instrucciones para editar esta plantilla:**
+1. Copia el bloque completo (desde `### Idea` hasta el final).
+2. Reemplaza cada `[...]` por tu contenido. No debe quedar ningún corchete en la versión final.
+3. Guarda tu código en un archivo `.cpp` junto al `.md` del problema y actualiza la ruta del `--8<--`.
+4. Deja `Ad hoc` en Algoritmo si tu solución no usa una técnica conocida. Si sí la usa, escribe el nombre exacto (ej: `Búsqueda binaria`, `DFS`, `Programación dinámica`).
+5. No elimines ni cambies los encabezados `###` — la página no se va a renderizar bien sin ellos.
+6. Antes de subir tu Pull Request revisa: que no queden `[...]`, que el código compile, y que la ruta del `--8<--` exista.
 
-### Idea (sin código)
+---
 
-Explica la solución en términos humanos, como si se la contaras a alguien en una pizarra. Evita hablar primero de C++ o de implementación; enfócate en la observación principal.
+## X — Nombre del problema
 
-### Conceptos clave a revisar
+### Idea
 
-- **Nombre del concepto o algoritmo:** resumen breve de qué hace y por qué aparece en este problema.
-- **Algoritmo ad hoc:** si no hay una técnica estándar, indica que la solución fue construida directamente para este caso.
+[Qué pide el problema en 1-2 líneas + la observación clave que lo resuelve. Resume con tus palabras, no copies el enunciado]
 
-### Conceptualización técnica
+### Pasos
 
-Traduce la idea a términos de algoritmia: estructura de datos, técnica y pasos.
+1. [Primer paso concreto, en imperativo: "Leer...", "Calcular...", "Ordenar..."]
+2. [Segundo paso]
+3. [Agrega más pasos si los necesitas, no hay límite]
 
-1. Paso principal de la solución.
-2. Paso principal de la solución.
-3. Paso principal de la solución.
+### Algoritmo
 
-**Complejidad:** `O(...)` tiempo y `O(...)` memoria.
+Ad hoc
+<!-- Reemplaza "Ad hoc" por el nombre del algoritmo si tu solución usa uno conocido -->
 
-### Solución
+### Código
 
 ```cpp
---8<-- "snippets/<nivel>/dia-XX/A_nombre.cpp"
+--8<-- "snippets/<nivel>/dia-XX/ejercicios/x_nombre_del_problema.cpp"
 ```
+<!-- Reemplaza la ruta por la ruta real dentro del repo si cambias el archivo de código -->
+
+**Idea contribuida por:** Nombre de persona o anónimo
+<!-- Si prefieres mantenerte en el anonimato, deja "anónimo" -->

@@ -11,4 +11,5 @@ fi
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install -r requirements.txt
 
+export NO_MKDOCS_2_WARNING=1
 exec .venv/bin/python -m mkdocs serve

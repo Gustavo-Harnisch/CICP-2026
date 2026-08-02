@@ -1,6 +1,6 @@
 # Campamento de Invierno ICPC 2026
 
-Repositorio para documentar las jornadas, clases, apuntes, ejercicios, pistas y soluciones del Campamento de Invierno ICPC 2026.
+Repositorio para documentar las jornadas, clases, apuntes, ejercicios, ideas de solución y código del Campamento de Invierno ICPC 2026.
 
 [link-pagina](https://gustavo-harnisch.github.io/CICP-2026/)
 
@@ -15,8 +15,8 @@ Nivel → Día → Clase / Apuntes / Ejercicios
 Los ejercicios pueden mantener el mismo nombre base para el código y su explicación:
 
 ```text
-D_Equal_Candies.cpp
-D_Equal_Candies.md
+snippets/inicial/dia-03/ejercicios/d_equal_candies.cpp
+snippets/inicial/dia-03/ejercicios/d_equal_candies.md
 ```
 
 ## Ver el sitio localmente

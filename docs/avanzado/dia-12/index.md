@@ -1,25 +1,19 @@
 # Día 12 — Cierre
 
-## Objetivos
+## Resumen
 
-- Integrar las técnicas avanzadas vistas durante el campamento.
-- Identificar patrones de modelamiento que se repiten en problemas difíciles.
-- Definir una ruta de entrenamiento posterior con foco técnico.
+El Día 12 correspondió al cierre de la actividad. No hubo clases regulares ni ejercicios; se realizó una charla con estadísticas del campamento y el cierre oficial.
 
-## Apuntes
+## Actividad
 
-### Mapa de técnicas
+### Estadísticas del campamento
 
-El cierre avanzado permite ordenar herramientas como randomización, persistencia, strings, dinámica avanzada, descomposición por raíz, offline, teoría de juegos, flujo y geometría. Cada una resuelve una clase de estructura distinta; reconocer esa estructura es parte central del entrenamiento.
+La jornada se centró en revisar indicadores generales de participación, desempeño y desarrollo de la actividad.
 
-### De técnica a criterio
+### Cierre oficial
 
-Saber implementar una técnica no basta. Hay que saber cuándo usarla, cuándo una versión más simple alcanza y qué condiciones necesita para ser correcta. Ese criterio se forma comparando problemas similares y entendiendo sus diferencias.
-
-### Entrenamiento posterior
-
-Una ruta efectiva combina reimplementación de plantillas, problemas temáticos y contests completos. Las plantillas deben estar probadas, pero el foco principal debe seguir siendo el modelamiento y la justificación de por qué la solución funciona.
+La organización cerró el campamento y dio por finalizadas las actividades académicas.
 
 ## Ejercicios
 
-Ver [ejercicios del día](ejercicios/index.md).
+No hubo ejercicios para esta jornada.

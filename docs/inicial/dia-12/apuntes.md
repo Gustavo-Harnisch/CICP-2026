@@ -1,19 +1,8 @@
 # Apuntes — Día 12
 
-## Conceptos principales
+No hay apuntes técnicos para esta jornada. El Día 12 fue el cierre de la actividad, sin clases regulares ni ejercicios.
 
-Pendiente de completar.
+## Registro
 
-## Sintaxis o librerías utilizadas
-
-Pendiente de completar.
-
-## Ejemplos
-
-```cpp
-// Pendiente de completar
-```
-
-## Errores comunes
-
-Pendiente de completar.
+- Charla de estadísticas del campamento.
+- Cierre oficial.

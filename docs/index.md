@@ -2,7 +2,7 @@
 
 ![Banner del Campamento de Invierno ICPC 2026](assets/banner-cicp-2026.png){ .site-banner }
 
-Bienvenido al repositorio de contenidos del **Campamento de Invierno ICPC 2026**. Este sitio reúne el material de las salas **Inicial** y **Avanzada**: clases, apuntes, ejercicios, pistas, soluciones y código en C++.
+Bienvenido al repositorio de contenidos del **Campamento de Invierno ICPC 2026**. Este sitio reúne el material de las salas **Inicial** y **Avanzada**: clases, apuntes, ejercicios, ideas de solución y código en C++ cuando correspondan.
 
 ## Accesos rápidos
 
@@ -15,12 +15,12 @@ Bienvenido al repositorio de contenidos del **Campamento de Invierno ICPC 2026**
 
 ## Cómo usar el sitio
 
-Cada jornada está organizada con objetivos, apuntes y un enlace directo a sus ejercicios. Para estudiar un día, entra al nivel correspondiente, abre la jornada y luego avanza a los ejercicios desde esa misma página.
+Cada jornada está organizada con objetivos, apuntes y, cuando existan ejercicios publicados en el sitio, un enlace directo a ellos. El Día 4 tuvo un concurso del sponsor Outliers en una plataforma externa, y el Día 12 fue una jornada de cierre sin clases ni ejercicios.
 
 ## Flujo recomendado para ejercicios
 
 1. Leer el enunciado completo.
-2. Intentar una solución propia antes de mirar pistas.
-3. Usar las pistas de forma progresiva cuando sea necesario.
-4. Revisar la idea del algoritmo y su complejidad.
-5. Comparar la implementación con el código en C++.
+2. Intentar una solución propia antes de revisar la contribución.
+3. Revisar la idea principal y la observación clave.
+4. Seguir los pasos propuestos y confirmar el algoritmo indicado.
+5. Comparar la implementación con el código en C++ cuando esté disponible.
