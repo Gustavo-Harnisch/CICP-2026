@@ -1,23 +1,45 @@
 # Guía de contribución
 
-Gracias por querer aportar al material del **Campamento de Invierno ICPC 2026**. La idea de este repositorio es mantener apuntes, ejercicios y soluciones en un formato claro, revisable y útil para quienes estudian programación competitiva.
+Gracias por querer aportar al material del **Campamento de Invierno ICPC 2026**. Este repositorio reúne apuntes, ejercicios y soluciones en un formato claro, revisable y útil para estudiar programación competitiva.
 
-## Formas de contribuir
+La guía está organizada como un flujo de trabajo: primero identifica qué quieres aportar, luego ubica los archivos correctos, aplica el estándar del repositorio y finalmente valida el sitio antes de abrir un pull request.
 
-Puedes ayudar con:
+## 1. Elige el tipo de aporte
 
-- Explicaciones de ejercicios.
-- Soluciones en C++.
-- Correcciones de apuntes, enlaces o errores de tipeo.
-- Mejoras de redacción y formato.
-- Recursos útiles para practicar.
-- Reportes de soluciones incorrectas o incompletas.
+Puedes contribuir de varias formas. Usa esta tabla para decidir por dónde empezar:
+
+| Tipo de aporte | Ejemplos | Archivos habituales |
+| --- | --- | --- |
+| Corrección menor | Tipeos, enlaces rotos, redacción confusa | `docs/`, `snippets/` |
+| Apuntes o material de clase | Explicaciones, observaciones, ejemplos | `docs/<nivel>/dia-XX/` |
+| Ejercicios | Ideas de solución, pasos, algoritmo, código | `snippets/<nivel>/dia-XX/ejercicios/` |
+| Recursos | Jueces, libros, guías, referencias | `docs/recursos.md` |
+| Reporte de problema | Solución incorrecta, archivo incompleto, formato roto | Issues o pull requests |
 
 Si no sabes si un aporte calza con el repositorio, abre un issue describiendo la idea antes de trabajar en ella.
 
-## Antes de empezar
+## 2. Prepara tu cambio
 
-Revisa si ya existe una página para el nivel y día correspondiente:
+Flujo recomendado:
+
+1. Haz un fork del repositorio.
+2. Crea una rama con nombre descriptivo.
+3. Haz cambios pequeños y enfocados.
+4. Verifica que el sitio compile.
+5. Abre un pull request explicando qué agregaste o corregiste.
+
+Ejemplos de nombres de rama:
+
+```text
+solucion-dia-03-inicial
+fix-link-cronograma
+apuntes-grafos-i
+recurso-dp
+```
+
+## 3. Ubica los archivos correctos
+
+Antes de agregar contenido, revisa si ya existe una página para el nivel y día correspondiente:
 
 ```text
 docs/inicial/dia-XX/
@@ -31,26 +53,27 @@ docs/<nivel>/dia-XX/index.md
 docs/<nivel>/dia-XX/ejercicios/index.md
 ```
 
-Los archivos `.cpp` deben ir preferentemente en:
+Para ejercicios, el contenido principal vive en `snippets/`:
 
 ```text
 snippets/<nivel>/dia-XX/ejercicios/
 ```
 
-Ejemplo:
-
-```text
-snippets/inicial/dia-03/ejercicios/a_nombre_del_problema.cpp
-```
-
-El Markdown de cada problema vive junto al `.cpp`:
+Cada problema debe tener su explicación en Markdown y, si corresponde, su código en C++:
 
 ```text
 snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.md
 snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.cpp
 ```
 
-## Ejemplos de referencia
+Ejemplo:
+
+```text
+snippets/inicial/dia-03/ejercicios/a_nombre_del_problema.md
+snippets/inicial/dia-03/ejercicios/a_nombre_del_problema.cpp
+```
+
+## 4. Revisa ejemplos antes de agregar ejercicios
 
 Antes de agregar un ejercicio nuevo, revisa estos ejemplos mínimos:
 
@@ -60,27 +83,17 @@ Antes de agregar un ejercicio nuevo, revisa estos ejemplos mínimos:
 - [Ejercicio A de inicial día 1](snippets/inicial/dia-01/ejercicios/a_is_it_a_cat.md)
 - [Código del ejercicio A de inicial día 1](snippets/inicial/dia-01/ejercicios/a_is_it_a_cat.cpp)
 
-Estos ejemplos muestran la relación esperada entre el wrapper de `docs/`, el compositor `ejercicios.md`, el listado `_listado.md`, el Markdown del problema y el archivo `.cpp` incluido mediante snippets.
+Estos ejemplos muestran la relación esperada entre:
 
-## Flujo recomendado
+- el wrapper de `docs/`,
+- el compositor `ejercicios.md`,
+- el listado `_listado.md`,
+- el Markdown del problema,
+- el archivo `.cpp` incluido mediante snippets.
 
-1. Haz un fork del repositorio.
-2. Crea una rama con nombre descriptivo.
-3. Realiza cambios pequeños y enfocados.
-4. Verifica que el sitio compile.
-5. Abre un pull request explicando qué agregaste o corregiste.
+## 5. Mantén la estructura de ejercicios
 
-Ejemplos de nombres de rama:
-
-```text
-solucion-dia-03-inicial
-fix-link-cronograma
-apuntes-grafos-i
-```
-
-## Estándar obligatorio para ejercicios
-
-Cada archivo `docs/<nivel>/dia-XX/ejercicios/index.md` debe actuar como wrapper y contener solo el título del día más la transclusión al snippet principal:
+Cada archivo `docs/<nivel>/dia-XX/ejercicios/index.md` debe actuar como wrapper. Debe contener solo el título del día y la transclusión al snippet principal:
 
 ```md
 # Ejercicios — Día N
@@ -95,6 +108,10 @@ Cada archivo `snippets/<nivel>/dia-XX/ejercicios.md` debe actuar como compositor
 
 --8<-- "snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.md"
 ```
+
+El listado `_listado.md` debe incluir el problema nuevo para que aparezca en la tabla de contenidos del día.
+
+## 6. Escribe cada problema con el estándar obligatorio
 
 Cada problema debe seguir exactamente este orden de secciones:
 
@@ -135,7 +152,7 @@ Ad hoc
 **Idea contribuida por:** Nombre de persona o anónimo
 ````
 
-Si todavía no hay solución, usa:
+Si todavía no hay solución, usa este placeholder:
 
 ```cpp
 #include <bits/stdc++.h>
@@ -147,19 +164,19 @@ int main() {
 }
 ```
 
-## Qué va en cada sección
+## 7. Cuida qué va en cada sección
 
-`Idea` debe explicar la observación principal en lenguaje humano. No debe partir hablando de C++, estructuras de datos ni implementación. La meta es que alguien pueda entender el enfoque en una pizarra.
+| Sección | Qué debe contener | Evita |
+| --- | --- | --- |
+| `Idea` | La observación principal en lenguaje humano | Partir hablando de C++ o implementación |
+| `Pasos` | Acciones concretas y ordenadas | Párrafos largos o pasos ambiguos |
+| `Algoritmo` | La técnica principal | Nombres inventados o demasiado específicos |
+| `Código` | Inclusión del `.cpp` con `--8<--` | Copiar código largo directamente en Markdown |
+| `Idea contribuida por` | Nombre de quien aportó la idea o `anónimo` | Dejar la sección vacía |
 
-`Pasos` debe convertir la idea en acciones concretas y ordenadas. Escribe los pasos en imperativo: "Leer...", "Calcular...", "Ordenar...", "Responder...".
+La sección `Idea` debe poder entenderse como explicación de pizarra. Después, los pasos convierten esa idea en una receta clara para implementarla.
 
-`Algoritmo` debe indicar la técnica principal. Si la solución no usa una técnica conocida, deja `Ad hoc`.
-
-`Código` debe incluir el código desde un archivo `.cpp` ubicado en `snippets/`, usando `--8<--`. No copies el código completo directamente en el Markdown salvo que sea estrictamente necesario.
-
-`Idea contribuida por` debe identificar a quien aportó la idea o dejar `anónimo`.
-
-## Índice de algoritmos
+## 8. Usa nombres consistentes de algoritmos
 
 El campo `### Algoritmo` alimenta el índice conceptual del repositorio. Usa nombres claros y consistentes:
 
@@ -173,17 +190,19 @@ El campo `### Algoritmo` alimenta el índice conceptual del repositorio. Usa nom
 
 Si una solución combina técnicas, usa el nombre dominante o una lista corta separada por comas.
 
-## Días especiales
+## 9. Respeta los días especiales
 
 No crees carpetas ni wrappers de ejercicios para jornadas sin contest publicado en el sitio.
 
-- Día 4: concurso del sponsor Outliers en plataforma externa.
-- Día 5: contest compartido entre niveles, gestionado por TopSort. Usa `snippets/compartidos/dia-05-topsort/`.
-- Día 12: cierre de la actividad, sin clases regulares ni ejercicios.
+| Día | Regla |
+| --- | --- |
+| Día 4 | Concurso del sponsor Outliers en plataforma externa; no hay ejercicios en el sitio. |
+| Día 5 | Contest compartido entre niveles, gestionado por TopSort. Usa `snippets/compartidos/dia-05-topsort/`. |
+| Día 12 | Cierre de la actividad; no hubo clases regulares ni ejercicios. |
 
-## Código C++
+## 10. Mantén el código C++ consistente
 
-Para mantener las soluciones consistentes:
+Para las soluciones:
 
 - Usa C++17 o superior.
 - Usa `#include <bits/stdc++.h>` y `using namespace std;`.
@@ -212,7 +231,7 @@ int main() {
 }
 ```
 
-Si el problema tiene múltiples casos de prueba, déjalo explícito:
+Si el problema tiene múltiples casos de prueba:
 
 ```cpp
 int main() {
@@ -226,7 +245,7 @@ int main() {
 }
 ```
 
-## Redacción
+## 11. Redacta para que otra persona aprenda
 
 Escribe en español claro y directo. La explicación debe ayudar a entender la idea, no solo describir el código.
 
@@ -237,9 +256,9 @@ Buenas prácticas:
 - Evita copiar enunciados completos de plataformas externas.
 - Usa nombres de algoritmos solo cuando aporten claridad.
 - Incluye casos borde importantes cuando sean relevantes.
-- Mantén un tono pedagógico, no competitivo contra quien está aprendiendo.
+- Mantén un tono pedagógico.
 
-## Validación local
+## 12. Valida localmente
 
 Antes de abrir un pull request, ejecuta:
 
@@ -249,12 +268,13 @@ python -m mkdocs build --strict
 
 También puedes levantar el sitio localmente siguiendo [stupid.md](stupid.md).
 
-## Checklist para pull requests
+## 13. Revisa el pull request antes de enviarlo
 
-Antes de enviar, revisa:
+Checklist final:
 
 - El contenido está en el nivel y día correcto.
-- El problema está incluido en `_listado.md` y en el compositor `ejercicios.md`.
+- El problema está incluido en `_listado.md`.
+- El problema está incluido en el compositor `ejercicios.md`.
 - La ruta del `--8<--` existe.
 - No quedaron marcadores `[...]` en una solución terminada.
 - El código compila.
