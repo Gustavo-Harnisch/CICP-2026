@@ -1,5 +1,5 @@
 site_name: Campamento de Invierno ICPC 2026
-site_description: Clases, apuntes, ejercicios, pistas y soluciones del campamento.
+site_description: Clases, apuntes, ejercicios, ideas de solución y código del campamento.
 site_url: https://gustavo-harnisch.github.io/CICP-2026/
 repo_name: Gustavo-Harnisch/CICP-2026
 repo_url: https://github.com/Gustavo-Harnisch/CICP-2026
@@ -43,6 +43,10 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+not_in_nav: |
+  **/apuntes.md
+  **/clase.md
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -59,6 +63,7 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.snippets:
       base_path: !relative $config_dir
+      check_paths: true
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.emoji:
@@ -84,7 +89,6 @@ nav:
           - Ejercicios: inicial/dia-03/ejercicios/index.md
       - Día 4 — Programación Dinámica:
           - inicial/dia-04/index.md
-          - Ejercicios: inicial/dia-04/ejercicios/index.md
       - Día 5 — Resolución de Problemas:
           - inicial/dia-05/index.md
           - Ejercicios: inicial/dia-05/ejercicios/index.md
@@ -102,7 +106,6 @@ nav:
           - Ejercicios: inicial/dia-11/ejercicios/index.md
       - Día 12 — Cierre:
           - inicial/dia-12/index.md
-          - Ejercicios: inicial/dia-12/ejercicios/index.md
 
   - Nivel avanzado:
       - Introducción: avanzado/index.md
@@ -117,7 +120,6 @@ nav:
           - Ejercicios: avanzado/dia-03/ejercicios/index.md
       - Día 4 — Programación Dinámica Avanzada:
           - avanzado/dia-04/index.md
-          - Ejercicios: avanzado/dia-04/ejercicios/index.md
       - Día 5 — Sqrt tricks y Algoritmos offline:
           - avanzado/dia-05/index.md
           - Ejercicios: avanzado/dia-05/ejercicios/index.md
@@ -135,7 +137,6 @@ nav:
           - Ejercicios: avanzado/dia-11/ejercicios/index.md
       - Día 12 — Cierre:
           - avanzado/dia-12/index.md
-          - Ejercicios: avanzado/dia-12/ejercicios/index.md
 
   - Recursos: recursos.md
 

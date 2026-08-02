@@ -1,8 +1,29 @@
+# Build de MkDocs
 site/
-.cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Cache local
+.cache/
+
+# Sistema operativo
 .DS_Store
+Thumbs.db
+
+# Editores
 .idea/
 .vscode/
-.venv/

@@ -2,7 +2,7 @@
 
 ![Banner del Campamento de Invierno ICPC 2026](docs/assets/banner-cicp-2026.png)
 
-Repositorio público de material para el **Campamento de Invierno ICPC 2026**. El sitio reúne apuntes, clases, ejercicios y soluciones de programación competitiva para los niveles inicial y avanzado.
+Repositorio público de material para el **Campamento de Invierno ICPC 2026**. El sitio reúne apuntes, clases, ejercicios, ideas de solución y código de programación competitiva para los niveles inicial y avanzado.
 
 Sitio publicado: <https://gustavo-harnisch.github.io/CICP-2026/>
 
@@ -26,9 +26,16 @@ docs/
         index.md
 plantillas/
 snippets/
+  inicial/
+    dia-01/
+      ejercicios.md
+      ejercicios/
+        _listado.md
+        a_nombre_del_problema.md
+        a_nombre_del_problema.cpp
 ```
 
-Cada día mantiene una página principal con objetivos y apuntes, y una página separada para los ejercicios de esa jornada.
+Cada día mantiene una página principal con objetivos y apuntes. Cuando hubo contest publicado en el sitio, la página de ejercicios vive en `docs/` como wrapper y el contenido real vive en `snippets/`.
 
 ## Contribuir
 
@@ -54,11 +61,17 @@ Si agregas código, preferimos mantenerlo como archivo `.cpp` dentro de `snippet
 
 ````md
 ```cpp
---8<-- "snippets/inicial/dia-01/solucion.cpp"
+--8<-- "snippets/inicial/dia-01/ejercicios/a_nombre_del_problema.cpp"
 ```
 ````
 
 Esto evita duplicar código y hace más fácil corregir soluciones.
+
+Casos especiales:
+
+- Día 4: concurso del sponsor Outliers en plataforma externa, sin ejercicios en el sitio.
+- Día 5: contest compartido entre niveles en `snippets/compartidos/dia-05-topsort/`.
+- Día 12: cierre de la actividad, sin clases regulares ni ejercicios.
 
 ## Desarrollo local
 

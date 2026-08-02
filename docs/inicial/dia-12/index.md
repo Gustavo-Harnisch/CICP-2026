@@ -1,25 +1,19 @@
 # Día 12 — Cierre
 
-## Objetivos
+## Resumen
 
-- Sintetizar las técnicas principales trabajadas durante el campamento.
-- Identificar fortalezas y temas que requieren práctica posterior.
-- Definir una forma de continuar entrenando con problemas adecuados.
+El Día 12 correspondió al cierre de la actividad. No hubo clases regulares ni ejercicios; se realizó una charla con estadísticas del campamento y el cierre oficial.
 
-## Apuntes
+## Actividad
 
-### Síntesis de contenidos
+### Estadísticas del campamento
 
-El cierre sirve para mirar el recorrido completo: implementación en C++, complejidad, estructuras de datos, greedy, búsqueda binaria, programación dinámica, matemáticas y grafos. Lo importante es entender qué tipo de pregunta responde cada técnica.
+La jornada se centró en revisar indicadores generales de participación, desempeño y desarrollo de la actividad.
 
-### Diagnóstico personal
+### Cierre oficial
 
-Una buena forma de cerrar es clasificar los errores frecuentes: lectura, modelamiento, implementación, casos borde o complejidad. Esa clasificación ayuda a decidir qué practicar primero después del campamento.
-
-### Plan de práctica
-
-La práctica efectiva combina problemas alcanzables con algunos desafíos más difíciles. Conviene resolver, revisar soluciones ajenas cuando sea necesario y reimplementar ideas importantes días después para comprobar que realmente quedaron aprendidas.
+La organización cerró el campamento y dio por finalizadas las actividades académicas.
 
 ## Ejercicios
 
-Ver [ejercicios del día](ejercicios/index.md).
+No hubo ejercicios para esta jornada.

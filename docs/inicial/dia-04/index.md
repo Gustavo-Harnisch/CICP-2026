@@ -26,4 +26,4 @@ Cuando una transición solo usa la fila anterior, un prefijo o una cantidad pequ
 
 ## Ejercicios
 
-Ver [ejercicios del día](ejercicios/index.md).
+No hay ejercicios publicados en este sitio para esta jornada. El jueves del Día 4 se realizó un concurso del sponsor Outliers en una plataforma externa, orientado a medir otras características de desempeño.

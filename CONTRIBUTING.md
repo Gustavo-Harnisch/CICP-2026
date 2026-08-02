@@ -34,25 +34,33 @@ docs/<nivel>/dia-XX/ejercicios/index.md
 Los archivos `.cpp` deben ir preferentemente en:
 
 ```text
-snippets/<nivel>/dia-XX/
+snippets/<nivel>/dia-XX/ejercicios/
 ```
 
 Ejemplo:
 
 ```text
-snippets/inicial/dia-03/A_busqueda_binaria.cpp
+snippets/inicial/dia-03/ejercicios/a_nombre_del_problema.cpp
+```
+
+El Markdown de cada problema vive junto al `.cpp`:
+
+```text
+snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.md
+snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.cpp
 ```
 
 ## Ejemplos de referencia
 
 Antes de agregar un ejercicio nuevo, revisa estos ejemplos mínimos:
 
-- [Inicial día 1 — Hello World](docs/inicial/dia-01/ejercicios/index.md)
-- [Código C++ de Hello World](snippets/inicial/dia-01/0_hello_world.cpp)
-- [Avanzado día 1 — Can You Drink](docs/avanzado/dia-01/ejercicios/index.md)
-- [Código C++ de Can You Drink](snippets/avanzado/dia-01/0_can_you_drink.cpp)
+- [Plantilla de ejercicio](plantillas/ejercicio.md)
+- [Snippets de inicial día 1](snippets/inicial/dia-01/ejercicios.md)
+- [Listado de inicial día 1](snippets/inicial/dia-01/ejercicios/_listado.md)
+- [Ejercicio A de inicial día 1](snippets/inicial/dia-01/ejercicios/a_is_it_a_cat.md)
+- [Código del ejercicio A de inicial día 1](snippets/inicial/dia-01/ejercicios/a_is_it_a_cat.cpp)
 
-Estos ejemplos muestran la relación esperada entre el Markdown del ejercicio y el archivo `.cpp` incluido mediante snippets. Para crear un ejercicio real, copia la misma estructura y cambia el nombre, link del enunciado, explicación, complejidad y ruta del código.
+Estos ejemplos muestran la relación esperada entre el wrapper de `docs/`, el compositor `ejercicios.md`, el listado `_listado.md`, el Markdown del problema y el archivo `.cpp` incluido mediante snippets.
 
 ## Flujo recomendado
 
@@ -72,77 +80,108 @@ apuntes-grafos-i
 
 ## Estándar obligatorio para ejercicios
 
-Cada archivo `ejercicios/index.md` debe contener los ejercicios como secciones de segundo nivel. No agregues una tabla manual al inicio: MkDocs genera la tabla de contenidos automáticamente a partir de los encabezados.
+Cada archivo `docs/<nivel>/dia-XX/ejercicios/index.md` debe actuar como wrapper y contener solo el título del día más la transclusión al snippet principal:
 
 ```md
 # Ejercicios — Día N
+
+--8<-- "snippets/<nivel>/dia-XX/ejercicios.md"
+```
+
+Cada archivo `snippets/<nivel>/dia-XX/ejercicios.md` debe actuar como compositor:
+
+```md
+# Ejercicios — Día N Nivel
+
+--8<-- "snippets/<nivel>/dia-XX/ejercicios/_listado.md"
+
+--8<-- "snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.md"
 ```
 
 Cada problema debe seguir exactamente este orden de secciones:
 
 1. `## Identificador — Nombre del problema`
-2. `**Link:** [Enunciado](URL de Codeforces)`
-3. `### Idea (sin código)`
-4. `### Conceptos clave a revisar`
-5. `### Conceptualización técnica`
-6. `### Solución`
+2. `### Idea`
+3. `### Pasos`
+4. `### Algoritmo`
+5. `### Código`
+6. `**Idea contribuida por:** Nombre de persona o anónimo`
 
-El identificador puede ser la letra del contest (`A`, `B`, `C`, etc.) o un número si se trata de un ejemplo interno. Los ejemplos de referencia usan `0` para dejar claro que no son problemas reales de Codeforces.
+El identificador debe ser la letra del contest (`A`, `B`, `C`, etc.). Si el contest salta una letra, respeta el listado original y no inventes un problema intermedio.
 
 Plantilla base:
 
 ````md
 ## A — Nombre del problema
 
-**Link:** [Enunciado](URL de Codeforces)
+### Idea
 
-### Idea (sin código)
+[Qué pide el problema en 1-2 líneas + la observación clave que lo resuelve]
 
-Explicación intuitiva de la observación principal.
+### Pasos
 
-### Conceptos clave a revisar
+1. [Primer paso concreto]
+2. [Segundo paso]
+3. [Agrega más pasos si los necesitas]
 
-- **Nombre del concepto o algoritmo:** resumen breve de qué hace y por qué aparece en este problema.
-- **Algoritmo ad hoc:** si no hay una técnica estándar, indica que la solución fue construida directamente para este caso.
+### Algoritmo
 
-### Conceptualización técnica
+Ad hoc
 
-Algoritmo, estructuras usadas, pasos y complejidad.
-
-### Solución
+### Código
 
 ```cpp
---8<-- "snippets/inicial/dia-XX/A_nombre.cpp"
+--8<-- "snippets/inicial/dia-XX/ejercicios/a_nombre_del_problema.cpp"
 ```
+
+**Idea contribuida por:** Nombre de persona o anónimo
 ````
 
 Si todavía no hay solución, usa:
 
-```md
-_Pendiente de agregar solución._
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    cout << "NOT CODE" << endl;
+    return 0;
+}
 ```
 
 ## Qué va en cada sección
 
-`Idea (sin código)` debe explicar la observación principal en lenguaje humano. No debe partir hablando de C++, estructuras de datos ni implementación. La meta es que alguien pueda entender el enfoque en una pizarra.
+`Idea` debe explicar la observación principal en lenguaje humano. No debe partir hablando de C++, estructuras de datos ni implementación. La meta es que alguien pueda entender el enfoque en una pizarra.
 
-`Conceptos clave a revisar` debe listar los conceptos generales detrás de la solución. No desarrolla la solución completa; solo orienta al lector sobre qué técnica o patrón está apareciendo.
+`Pasos` debe convertir la idea en acciones concretas y ordenadas. Escribe los pasos en imperativo: "Leer...", "Calcular...", "Ordenar...", "Responder...".
 
-`Conceptualización técnica` traduce la idea a términos de algoritmia: técnica usada, estructuras de datos, pasos ordenados y complejidad.
+`Algoritmo` debe indicar la técnica principal. Si la solución no usa una técnica conocida, deja `Ad hoc`.
 
-`Solución` debe incluir el código desde un archivo `.cpp` ubicado en `snippets/`, usando `--8<--`. No copies el código completo directamente en el Markdown salvo que sea estrictamente necesario.
+`Código` debe incluir el código desde un archivo `.cpp` ubicado en `snippets/`, usando `--8<--`. No copies el código completo directamente en el Markdown salvo que sea estrictamente necesario.
 
-## Conceptos clave
+`Idea contribuida por` debe identificar a quien aportó la idea o dejar `anónimo`.
 
-La sección `Conceptos clave a revisar` debe mencionar las ideas generales que están detrás de la solución. No reemplaza la explicación completa: solo orienta al lector sobre qué debería repasar.
+## Índice de algoritmos
 
-Ejemplos de buen formato:
+El campo `### Algoritmo` alimenta el índice conceptual del repositorio. Usa nombres claros y consistentes:
 
-- **Árboles balanceados:** estructura que mantiene elementos ordenados y permite insertar, borrar y consultar sin recorrer todo.
-- **Búsqueda binaria:** técnica para encontrar una frontera cuando existe una condición monotónica.
-- **Algoritmo ad hoc:** solución diseñada directamente para el problema cuando no se usa una técnica estándar.
+- `Ad hoc`
+- `Búsqueda binaria`
+- `DFS`
+- `BFS`
+- `Programación dinámica`
+- `Flujo máximo`
+- `Aho-Corasick`
 
-Si la solución no usa un algoritmo clásico, dilo explícitamente como `Algoritmo ad hoc` y resume qué patrón simple aplica.
+Si una solución combina técnicas, usa el nombre dominante o una lista corta separada por comas.
+
+## Días especiales
+
+No crees carpetas ni wrappers de ejercicios para jornadas sin contest publicado en el sitio.
+
+- Día 4: concurso del sponsor Outliers en plataforma externa.
+- Día 5: contest compartido entre niveles, gestionado por TopSort. Usa `snippets/compartidos/dia-05-topsort/`.
+- Día 12: cierre de la actividad, sin clases regulares ni ejercicios.
 
 ## Código C++
 
@@ -196,7 +235,7 @@ Escribe en español claro y directo. La explicación debe ayudar a entender la i
 Buenas prácticas:
 
 - Explica primero la intuición.
-- Después formaliza con técnica y complejidad.
+- Después formaliza con técnica y, si aporta claridad, complejidad.
 - Evita copiar enunciados completos de plataformas externas.
 - Usa nombres de algoritmos solo cuando aporten claridad.
 - Incluye casos borde importantes cuando sean relevantes.
@@ -217,7 +256,9 @@ También puedes levantar el sitio localmente siguiendo [stupid.md](stupid.md).
 Antes de enviar, revisa:
 
 - El contenido está en el nivel y día correcto.
-- Los enlaces a enunciados funcionan.
+- El problema está incluido en `_listado.md` y en el compositor `ejercicios.md`.
+- La ruta del `--8<--` existe.
+- No quedaron marcadores `[...]` en una solución terminada.
 - El código compila.
 - La solución no está duplicada en varios lugares.
 - El Markdown se ve ordenado.

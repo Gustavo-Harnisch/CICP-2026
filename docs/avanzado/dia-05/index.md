@@ -26,4 +26,6 @@ Estas ideas sirven cuando una solución directa por consulta es demasiado lenta,
 
 ## Ejercicios
 
-Ver [ejercicios del día](ejercicios/index.md).
+El Día 5 tuvo un contest compartido para ambos niveles, gestionado por TopSort en Codeforces. No hubo un set separado para inicial y avanzado.
+
+Ver [contest compartido del día](ejercicios/index.md).

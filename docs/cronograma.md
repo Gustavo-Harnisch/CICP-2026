@@ -1,7 +1,7 @@
 # Cronograma
 
 Resumen del horario diario y del itinerario de temas para ambos niveles.
-Para el detalle de cada jornada (resumen, material y ejercicios), entra
+Para el detalle de cada jornada (resumen, material y ejercicios cuando correspondan), entra
 al día correspondiente desde el menú **Nivel inicial** o **Nivel avanzado**.
 
 ## Horario de actividades
@@ -22,8 +22,8 @@ al día correspondiente desde el menú **Nivel inicial** o **Nivel avanzado**.
     paseo en barco durante la tarde. Ambas actividades son cortesía de la
     organización y no tienen costo para los participantes.
 
-    El último día, viernes 31 de julio, las actividades finalizarán a las
-    13:30 después del almuerzo.
+    El último día, viernes 31 de julio, no hubo clases regulares ni ejercicios:
+    se realizó una charla de estadísticas y el cierre de la actividad.
 
 ## Itinerario
 
@@ -34,15 +34,15 @@ al día correspondiente desde el menú **Nivel inicial** o **Nivel avanzado**.
     | Lunes 20 | [C++](inicial/dia-01/index.md) | Benjamín Letelier |
     | Martes 21 | [Complejidad algorítmica, pilas, colas, set y map](inicial/dia-02/index.md) | Alex Blanchard |
     | Miércoles 22 | [Sorting, greedy y búsqueda binaria](inicial/dia-03/index.md) | Blaz Korecic |
-    | Jueves 23 | [Programación dinámica](inicial/dia-04/index.md) — evento sponsor oro | Constanza Vásquez |
-    | Viernes 24 | [Resolución de problemas](inicial/dia-05/index.md) — charla sponsor TopSort | Ignacio Muñoz |
+    | Jueves 23 | [Programación dinámica](inicial/dia-04/index.md) — concurso sponsor Outliers en plataforma externa, sin ejercicios en el sitio | Constanza Vásquez |
+    | Viernes 24 | [Resolución de problemas](inicial/dia-05/index.md) — contest compartido gestionado por TopSort | Ignacio Muñoz |
     | Sábado 25 | Choripanada y paseo en barco | — |
     | Domingo 26 | Descanso | — |
     | Lunes 27 | [Brute force y matemáticas](inicial/dia-08/index.md) | Cristian Nettle |
     | Martes 28 | [Grafos I](inicial/dia-09/index.md) | Nicolás Rojas |
     | Miércoles 29 | [Resolución de problemas](inicial/dia-10/index.md) — charla sponsor Neuralworks | Cristian Nettle |
     | Jueves 30 | [Grafos II](inicial/dia-11/index.md) | Alex Blanchard |
-    | Viernes 31 | [Cierre](inicial/dia-12/index.md) | — |
+    | Viernes 31 | [Cierre](inicial/dia-12/index.md) — charla de estadísticas y cierre, sin clases ni ejercicios | — |
 
 === "Nivel avanzado"
 
@@ -51,12 +51,12 @@ al día correspondiente desde el menú **Nivel inicial** o **Nivel avanzado**.
     | Lunes 20 | [Algoritmos randomizados](avanzado/dia-01/index.md) | Sebastián Torrealba |
     | Martes 21 | [EDD's persistentes](avanzado/dia-02/index.md) | Benjamín Letelier |
     | Miércoles 22 | [Prefix Function y Aho-Corasick](avanzado/dia-03/index.md) | Ignacio Muñoz |
-    | Jueves 23 | [Programación dinámica avanzada](avanzado/dia-04/index.md) — evento sponsor oro | Blaz Korecic |
-    | Viernes 24 | [Sqrt tricks y algoritmos offline](avanzado/dia-05/index.md) — charla sponsor TopSort | Abner Vidal |
+    | Jueves 23 | [Programación dinámica avanzada](avanzado/dia-04/index.md) — concurso sponsor Outliers en plataforma externa, sin ejercicios en el sitio | Blaz Korecic |
+    | Viernes 24 | [Sqrt tricks y algoritmos offline](avanzado/dia-05/index.md) — contest compartido gestionado por TopSort | Abner Vidal |
     | Sábado 25 | Choripanada y paseo en barco | — |
     | Domingo 26 | Descanso | — |
     | Lunes 27 | [Teoría de juegos](avanzado/dia-08/index.md) | Marcelo Lemus |
     | Martes 28 | [Flujo](avanzado/dia-09/index.md) | Abner Vidal |
     | Miércoles 29 | [Resolución de problemas](avanzado/dia-10/index.md) — charla sponsor Neuralworks | Marcelo Lemus |
     | Jueves 30 | [Geometría computacional](avanzado/dia-11/index.md) | Sebastián Torrealba |
-    | Viernes 31 | [Cierre](avanzado/dia-12/index.md) | — |
+    | Viernes 31 | [Cierre](avanzado/dia-12/index.md) — charla de estadísticas y cierre, sin clases ni ejercicios | — |
