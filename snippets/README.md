@@ -41,7 +41,9 @@ título del día y transcluir su módulo principal:
 ```
 
 Para días con varios problemas, `ejercicios.md` actúa como compositor y delega
-el listado y cada problema a archivos independientes:
+la tabla de contenidos y cada problema a archivos independientes. No agregues
+un `# Ejercicios` dentro del snippet compositor, porque el título ya está en
+`docs/{nivel}/dia-XX/ejercicios/index.md`.
 
 ```markdown
 --8<-- "snippets/inicial/dia-01/ejercicios/_listado.md"

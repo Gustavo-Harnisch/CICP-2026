@@ -1,5 +1,3 @@
-# Ejercicios — Día 11 Avanzado
-
 --8<-- "snippets/avanzado/dia-11/ejercicios/_listado.md"
 
 --8<-- "snippets/avanzado/dia-11/ejercicios/a_be_positive.md"

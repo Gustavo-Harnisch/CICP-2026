@@ -56,7 +56,7 @@ Antes de agregar un ejercicio nuevo, revisa estos ejemplos mínimos:
 
 - [Plantilla de ejercicio](plantillas/ejercicio.md)
 - [Snippets de inicial día 1](snippets/inicial/dia-01/ejercicios.md)
-- [Listado de inicial día 1](snippets/inicial/dia-01/ejercicios/_listado.md)
+- [Tabla de contenidos de inicial día 1](snippets/inicial/dia-01/ejercicios/_listado.md)
 - [Ejercicio A de inicial día 1](snippets/inicial/dia-01/ejercicios/a_is_it_a_cat.md)
 - [Código del ejercicio A de inicial día 1](snippets/inicial/dia-01/ejercicios/a_is_it_a_cat.cpp)
 
@@ -88,11 +88,9 @@ Cada archivo `docs/<nivel>/dia-XX/ejercicios/index.md` debe actuar como wrapper 
 --8<-- "snippets/<nivel>/dia-XX/ejercicios.md"
 ```
 
-Cada archivo `snippets/<nivel>/dia-XX/ejercicios.md` debe actuar como compositor:
+Cada archivo `snippets/<nivel>/dia-XX/ejercicios.md` debe actuar como compositor. No agregues otro `# Ejercicios`; ese título ya vive en el wrapper de `docs/`.
 
 ```md
-# Ejercicios — Día N Nivel
-
 --8<-- "snippets/<nivel>/dia-XX/ejercicios/_listado.md"
 
 --8<-- "snippets/<nivel>/dia-XX/ejercicios/a_nombre_del_problema.md"

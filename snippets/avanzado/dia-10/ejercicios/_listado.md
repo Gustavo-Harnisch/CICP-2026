@@ -1,4 +1,4 @@
-## Listado de problemas
+## Tabla de contenidos
 
 | ID | Problema | Entrada/salida | Tiempo | Memoria | Indicador |
 | --- | --- | --- | --- | --- | --- |

@@ -1,16 +1,12 @@
 ## I — Stand-up Comedian
 
-# Plantilla de contribución — índice de algoritmos
-
-**Instrucciones para editar esta plantilla:**
-1. Copia el bloque completo (desde `### Idea` hasta el final).
-2. Reemplaza cada `[...]` por tu contenido. No debe quedar ningún corchete en la versión final.
-3. Guarda tu código en un archivo `.cpp` dentro del repo y actualiza la ruta del `--8<--` para que apunte a ese archivo.
-4. Deja `Ad hoc` en Algoritmo si tu solución no usa una técnica conocida. Si sí la usa, escribe el nombre exacto (ej: `Búsqueda binaria`, `DFS`, `Programación dinámica`).
-5. No elimines ni cambies los encabezados `###` — la página no se va a renderizar bien sin ellos.
-6. Antes de subir tu Pull Request revisa: que no queden `[...]`, que el código compile, y que la ruta del `--8<--` exista.
-
----
+??? info "Plantilla de contribución — índice de algoritmos"
+    1. Copia el bloque completo (desde `### Idea` hasta el final).
+    2. Reemplaza cada `[...]` por tu contenido. No debe quedar ningún corchete en la versión final.
+    3. Guarda tu código en un archivo `.cpp` dentro del repo y actualiza la ruta del `--8<--` para que apunte a ese archivo.
+    4. Deja `Ad hoc` en Algoritmo si tu solución no usa una técnica conocida. Si sí la usa, escribe el nombre exacto (ej: `Búsqueda binaria`, `DFS`, `Programación dinámica`).
+    5. No elimines ni cambies los encabezados `###` — la página no se va a renderizar bien sin ellos.
+    6. Antes de subir tu Pull Request revisa: que no queden `[...]`, que el código compile, y que la ruta del `--8<--` exista.
 
 ### Idea
 

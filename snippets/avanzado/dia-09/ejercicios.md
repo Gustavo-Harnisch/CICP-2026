@@ -1,5 +1,3 @@
-# Ejercicios — Día 9 Avanzado
-
 --8<-- "snippets/avanzado/dia-09/ejercicios/_listado.md"
 
 --8<-- "snippets/avanzado/dia-09/ejercicios/a_robin_hood_and_the_major_oak.md"

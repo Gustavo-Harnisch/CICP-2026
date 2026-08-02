@@ -1,5 +1,3 @@
-# Ejercicios — Día 3 Avanzado
-
 --8<-- "snippets/avanzado/dia-03/ejercicios/_listado.md"
 
 --8<-- "snippets/avanzado/dia-03/ejercicios/a_lucky.md"

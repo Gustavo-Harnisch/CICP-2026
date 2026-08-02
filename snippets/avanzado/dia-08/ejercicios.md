@@ -1,5 +1,3 @@
-# Ejercicios — Día 8 Avanzado
-
 --8<-- "snippets/avanzado/dia-08/ejercicios/_listado.md"
 
 --8<-- "snippets/avanzado/dia-08/ejercicios/a_all_pairs_segments.md"

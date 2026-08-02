@@ -1,5 +1,3 @@
-# Ejercicios — Día 10 Avanzado
-
 --8<-- "snippets/avanzado/dia-10/ejercicios/_listado.md"
 
 --8<-- "snippets/avanzado/dia-10/ejercicios/a_three_doors.md"

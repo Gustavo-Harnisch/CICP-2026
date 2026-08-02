@@ -1,5 +1,3 @@
-# Ejercicios — Día 2 Avanzado
-
 --8<-- "snippets/avanzado/dia-02/ejercicios/_listado.md"
 
 --8<-- "snippets/avanzado/dia-02/ejercicios/a_train_and_queries.md"
